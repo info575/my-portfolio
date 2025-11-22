@@ -1,0 +1,103 @@
+
+@{
+    ViewData["Title"] = "Портфолио";
+}
+
+<div class="container">
+    <header class="hero-section text-center reveal">
+        <h1 class="neon-glow">Господин</h1>
+        <p class="tagline">Full-stack разработчик, тимлид, творец цифровых реальностей. Ломаю код, создаю будущее.</p>
+    </header>
+
+    <section id="skills" class="reveal">
+        <h2 class="section-title">Стек и навыки</h2>
+        <div class="skills-grid">
+            <div class="skill-card"><i class="fa-brands fa-unity"></i>Unity (AR)</div>
+            <div class="skill-card"><i class="fa-solid fa-code"></i>.NET & C#</div>
+            <div class="skill-card"><i class="fa-solid fa-cloud"></i>API-интеграции</div>
+            <div class="skill-card"><i class="fa-solid fa-robot"></i>Автоматизация</div>
+            <div class="skill-card"><i class="fa-brands fa-telegram"></i>Telegram-боты</div>
+            <div class="skill-card"><i class="fa-solid fa-share-nodes"></i>SMM</div>
+            <div class="skill-card"><i class="fa-solid fa-gamepad"></i>Геймдев</div>
+            <div class="skill-card"><i class="fa-solid fa-layer-group"></i>Full-stack</div>
+        </div>
+    </section>
+
+    <section id="projects" class="reveal">
+        <h2 class="section-title">Проекты</h2>
+        <div class="swiper-container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="project-card">
+                        <h3>Психологический хоррор</h3>
+                        <p>Разработка на Unity. Проект, который заставит вас усомниться в реальности.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project-card">
+                        <h3>FinTrack</h3>
+                        <p>Система для учета финансов. Порядок в цифрах, контроль над будущим.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project-card">
+                        <h3>Fluxoria</h3>
+                        <p>Проект-загадка. Скоро.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project-card">
+                        <h3>Follow Up</h3>
+                        <p>CRM-система для автоматизации и контроля.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Add Pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Add Navigation -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <section id="leadership" class="reveal">
+        <h2 class="section-title">Тимлид</h2>
+        <div class="leadership-content">
+            <p>Не просто руковожу, а веду за собой. Превращаю команды в легионы, а проекты — в легенды. Моя задача — раскрыть потенциал каждого и направить его на достижение общей цели. Мы не боимся сложных задач, мы их ищем.</p>
+        </div>
+    </section>
+
+    <section id="philosophy" class="reveal">
+        <h2 class="section-title">Философия</h2>
+        <div class="philosophy-content">
+            <p>Код — это не просто строки. Это оружие, инструмент, искусство. Я создаю не просто работающие приложения, а системы, которые живут, дышат и меняют правила игры. Чистая архитектура, бескомпромиссная эффективность и дерзкий дизайн — вот мои принципы. Я не следую трендам, я их задаю.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="reveal">
+        <h2 class="section-title">Связаться со мной</h2>
+        <div class="contact-form-wrapper">
+            <form id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder=" " required>
+                    <label for="name">Имя</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder=" " required>
+                    <label for="email">Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+                    <label for="message">Сообщение</label>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="neon-button">Отправить</button>
+                </div>
+            </form>
+        </div>
+        <div class="text-center" style="margin-top: 40px;">
+            <p>Или найдите меня здесь:</p>
+            <a href="https://t.me/Baforest" class="neon-button">Telegram</a>
+        </div>
+    </section>
+</div>
