@@ -1,0 +1,138 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "FurnitureStore.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "FurnitureStore.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/FurnitureStore.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FurnitureStore.Application.dll": {}
+        }
+      },
+      "FurnitureStore.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/FurnitureStore.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FurnitureStore.Domain.dll": {}
+        }
+      },
+      "FurnitureStore.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "FurnitureStore.Application": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/FurnitureStore.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FurnitureStore.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FurnitureStore.Application/1.0.0": {
+      "type": "project",
+      "path": "../FurnitureStore.Application/FurnitureStore.Application.csproj",
+      "msbuildProject": "../FurnitureStore.Application/FurnitureStore.Application.csproj"
+    },
+    "FurnitureStore.Domain/1.0.0": {
+      "type": "project",
+      "path": "../FurnitureStore.Domain/FurnitureStore.Domain.csproj",
+      "msbuildProject": "../FurnitureStore.Domain/FurnitureStore.Domain.csproj"
+    },
+    "FurnitureStore.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../FurnitureStore.Infrastructure/FurnitureStore.Infrastructure.csproj",
+      "msbuildProject": "../FurnitureStore.Infrastructure/FurnitureStore.Infrastructure.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "FurnitureStore.Application >= 1.0.0",
+      "FurnitureStore.Infrastructure >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/user/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/user/faimproject/FurnitureStore.Web/FurnitureStore.Web.csproj",
+      "projectName": "FurnitureStore.Web",
+      "projectPath": "/home/user/faimproject/FurnitureStore.Web/FurnitureStore.Web.csproj",
+      "packagesPath": "/home/user/.nuget/packages/",
+      "outputPath": "/home/user/faimproject/FurnitureStore.Web/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/user/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "/home/user/faimproject/FurnitureStore.Application/FurnitureStore.Application.csproj": {
+              "projectPath": "/home/user/faimproject/FurnitureStore.Application/FurnitureStore.Application.csproj"
+            },
+            "/home/user/faimproject/FurnitureStore.Infrastructure/FurnitureStore.Infrastructure.csproj": {
+              "projectPath": "/home/user/faimproject/FurnitureStore.Infrastructure/FurnitureStore.Infrastructure.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.200"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/nix/store/3hhkyi53ky9qwjj9vjzg0pyq333vlrla-dotnet-sdk-9.0.203/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

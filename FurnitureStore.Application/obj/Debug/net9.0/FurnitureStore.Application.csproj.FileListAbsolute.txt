@@ -1,0 +1,15 @@
+/home/user/faimproject/FurnitureStore.Application/bin/Debug/net9.0/FurnitureStore.Application.deps.json
+/home/user/faimproject/FurnitureStore.Application/bin/Debug/net9.0/FurnitureStore.Application.dll
+/home/user/faimproject/FurnitureStore.Application/bin/Debug/net9.0/FurnitureStore.Application.pdb
+/home/user/faimproject/FurnitureStore.Application/bin/Debug/net9.0/FurnitureStore.Domain.dll
+/home/user/faimproject/FurnitureStore.Application/bin/Debug/net9.0/FurnitureStore.Domain.pdb
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.csproj.AssemblyReference.cache
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.AssemblyInfoInputs.cache
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.AssemblyInfo.cs
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.csproj.CoreCompileInputs.cache
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/Furnitur.974ADAFD.Up2Date
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.dll
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/refint/FurnitureStore.Application.dll
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/FurnitureStore.Application.pdb
+/home/user/faimproject/FurnitureStore.Application/obj/Debug/net9.0/ref/FurnitureStore.Application.dll
