@@ -11,9 +11,9 @@ namespace FurnitureStore.Infrastructure
         {
             return new List<Product>
             {
-                new Product { Id = 1, Name = "Chair", Price = 50.00m },
-                new Product { Id = 2, Name = "Table", Price = 150.00m },
-                new Product { Id = 3, Name = "Sofa", Price = 500.00m }
+                new Product { Id = 1, Name = "Стул", Price = 50.00m },
+                new Product { Id = 2, Name = "Стол", Price = 150.00m },
+                new Product { Id = 3, Name = "Диван", Price = 500.00m }
             };
         }
     }

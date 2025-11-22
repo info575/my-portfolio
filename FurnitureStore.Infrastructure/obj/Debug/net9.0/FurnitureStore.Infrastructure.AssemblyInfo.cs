@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FurnitureStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d62a18c0e1d5c95e4831bb7b57189dec792465a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5dc6c2d4de0e1bddd6310b2ce7e59826eed7c9a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("FurnitureStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FurnitureStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

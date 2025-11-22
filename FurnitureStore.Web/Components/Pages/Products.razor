@@ -2,10 +2,10 @@
 @using FurnitureStore.Application
 @inject IProductRepository ProductRepository
 
-<PageTitle>Products</PageTitle>
+<PageTitle>Товары</PageTitle>
 
 <div class="container">
-    <h1 class="text-center my-4">Our Products</h1>
+    <h1 class="text-center my-4">Наши Товары</h1>
     <div class="row">
         @foreach (var product in ProductRepository.GetProducts())
         {

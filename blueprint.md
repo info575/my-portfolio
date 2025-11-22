@@ -17,15 +17,11 @@ The solution is divided into the following projects:
 ## Implemented Features
 
 - **Product Listing:** Displays a list of products with their names and prices.
+- **Russian Localization:** The application has been translated to Russian.
 
 ## Current Plan
 
-- Create a new Razor component to display the product list.
-- Inject the `IProductRepository` to fetch product data.
-- Style the product list with a modern and clean design.
-- Use a card-based layout for each product.
-- Add a title to the page.
-- Use a color palette that is easy on the eyes.
-- Use a clean and readable font.
-- Ensure the layout is responsive.
-
+- **Translate Navigation:** Update the navigation bar to use Russian text for the brand and links.
+- **Translate Home Page:** Translate the text on the home page, including the main headline, subtitle, and call-to-action button.
+- **Translate Products Page:** Translate the title on the products page.
+- **Translate Product Data:** Update the product names in our repository to be in Russian.
