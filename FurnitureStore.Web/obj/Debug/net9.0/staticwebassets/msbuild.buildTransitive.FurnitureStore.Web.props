@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../buildMultiTargeting/FurnitureStore.Web.props" />
-</Project>

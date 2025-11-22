@@ -1,27 +1,25 @@
-
 # Blueprint
 
 ## Overview
 
-This document outlines the structure and design of the FurnitureStore application. The application is built using a clean architecture approach with a .NET backend.
+This is a WPF application for a furniture store.
 
 ## Project Structure
 
-The solution is divided into the following projects:
+*   `FurnitureStore.Wpf/`: The main WPF project.
+    *   `App.xaml`: The application definition.
+    *   `App.xaml.cs`: The code-behind for the application definition.
+    *   `MainWindow.xaml`: The main window of the application.
+    *   `MainWindow.xaml.cs`: The code-behind for the main window.
+    *   `FurnitureStore.Wpf.csproj`: The project file.
 
-- **FurnitureStore.Domain:** Contains the core domain entities.
-- **FurnitureStore.Application:** Contains application logic and interfaces.
-- **FurnitureStore.Infrastructure:** Contains implementations for interfaces defined in the application layer, such as repositories.
-- **FurnitureStore.Web:** The main web application project.
+## Current Task
 
-## Implemented Features
+Create a new WPF application.
 
-- **Product Listing:** Displays a list of products with their names and prices.
-- **Russian Localization:** The application has been translated to Russian.
+### Steps
 
-## Current Plan
-
-- **Translate Navigation:** Update the navigation bar to use Russian text for the brand and links.
-- **Translate Home Page:** Translate the text on the home page, including the main headline, subtitle, and call-to-action button.
-- **Translate Products Page:** Translate the title on the products page.
-- **Translate Product Data:** Update the product names in our repository to be in Russian.
+1.  Delete the existing web application.
+2.  Create a new WPF project named `FurnitureStore.Wpf`.
+3.  Enable Windows targeting for the project.
+4.  Restore the project dependencies.
